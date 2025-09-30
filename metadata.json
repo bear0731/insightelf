@@ -1,0 +1,7 @@
+{
+  "name": "問題小精靈 (InsightElf)",
+  "description": "An intelligent assistant for class discussions, interviews, and research. It helps users record, transcribe, summarize, and analyze conversations in real-time, providing insightful question suggestions to deepen understanding.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
